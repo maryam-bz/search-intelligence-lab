@@ -1,7 +1,7 @@
 # Search Intelligence Lab — application portfolio
 
 **Independent project by Maryam Bahrami Zanjani · December 2026**  
-**Open `portfolio_demo.html`** (standalone, offline dashboard). All data are synthetic. Not affiliated with trivago.
+[Open the live dashboard](https://maryam-bz.github.io/search-intelligence-lab/) or open `portfolio_demo.html` offline. All data are synthetic. Not affiliated with trivago.
 
 ## Why it exists
 An experimental SEM decision-support workflow built during a career transition from physics and energy optimization. The goal is to show a reproducible path from marketing signals to human-reviewed investigation, not simulate years of Google Ads experience.
@@ -73,3 +73,9 @@ API calls can incur costs and should only be used with authorized data. The opti
 - Verified campaign tabs, prefilled evidence, slider at 15% and 55%, and no horizontal overflow in headless Chromium at 1400px and 390px.
 
 The standalone HTML includes Plotly locally and can be opened in a normal browser without a server or API key. The optional live-LLM workflow is separate.
+
+## GitHub Pages
+
+In **Settings → Pages → Build and deployment**, select **GitHub Actions** as the source once. The existing `gh-pages` branch stores the generated site.
+
+Each push to `main` runs Black and pytest, rebuilds the dashboard with uv, updates `gh-pages`, and deploys the same files to Pages. The workflow uses the built-in GitHub token. To republish manually, run **Actions → Publish dashboard → Run workflow** on `main`.
