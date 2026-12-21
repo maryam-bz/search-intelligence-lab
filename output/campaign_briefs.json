@@ -1,0 +1,291 @@
+[
+  {
+    "id": "France_brand",
+    "market": "France",
+    "channel": "brand",
+    "priority": "HIGH",
+    "finding": "Conversion efficiency fell despite broadly stable acquisition volume and spend.",
+    "next_checks": [
+      "Check conversion action definitions and reporting lag",
+      "Segment device, query mix and landing page",
+      "Check hotel offer availability and tracking changes"
+    ],
+    "observations": [
+      "Spend: EUR 3,724 → EUR 3,730",
+      "Clicks: 7,076 → 7,091",
+      "Attributed referral revenue: EUR 7,827 → EUR 5,113",
+      "ROAS: 2.10 → 1.37"
+    ],
+    "offline": "VERIFIED OBSERVATIONS (synthetic)\n• Spend: EUR 3,724 → EUR 3,730\n• Clicks: 7,076 → 7,091\n• Attributed referral revenue: EUR 7,827 → EUR 5,113\n• ROAS: 2.10 → 1.37\n\nINVESTIGATION PRIORITY\nConversion efficiency fell despite broadly stable acquisition volume and spend.\n\nPOSSIBLE EXPLANATIONS — NOT VERIFIED\nAuction, traffic mix, measurement, and site experience require independent evidence.\n\nNEXT CHECKS\n• Check conversion action definitions and reporting lag\n• Segment device, query mix and landing page\n• Check hotel offer availability and tracking changes\n\nDECISION GATE\nNo automated budget changes. Validate evidence and obtain human approval.\n\nLIMITATION\nSynthetic data, no actual ad-platform access or causal estimate.",
+    "baseline": {
+      "cost_eur": 3723.7,
+      "clicks": 7076.0,
+      "conversions": 424.0,
+      "cpc": 0.5262436404748445,
+      "cvr": 0.059920859242509894,
+      "cpa": 8.782311320754717,
+      "roas": 2.101952359212611,
+      "referral_revenue_eur": 7827.04
+    },
+    "recent": {
+      "cost_eur": 3730.24,
+      "clicks": 7091.0,
+      "conversions": 277.0,
+      "cpc": 0.5260527429135523,
+      "cvr": 0.03906360174869553,
+      "cpa": 13.466570397111912,
+      "roas": 1.370801878699494,
+      "referral_revenue_eur": 5113.42
+    },
+    "platform": [
+      {
+        "market": "France",
+        "period": "baseline",
+        "search_impression_share": "0.88",
+        "search_lost_is_rank": "0.08",
+        "search_lost_is_budget": "0.04",
+        "note": "Illustrative diagnostic variables; not from Google Ads"
+      },
+      {
+        "market": "France",
+        "period": "recent",
+        "search_impression_share": "0.87",
+        "search_lost_is_rank": "0.09",
+        "search_lost_is_budget": "0.04",
+        "note": "Illustrative diagnostic variables; not from Google Ads"
+      }
+    ]
+  },
+  {
+    "id": "Germany_brand",
+    "market": "Germany",
+    "channel": "brand",
+    "priority": "HIGH",
+    "finding": "Cost per click rose materially without a corresponding increase in clicks or conversions.",
+    "next_checks": [
+      "Check Change History and Smart Bidding targets",
+      "Inspect Auction Insights and Search impression share",
+      "Segment search terms, device and conversion lag"
+    ],
+    "observations": [
+      "Spend: EUR 5,076 → EUR 6,436",
+      "Clicks: 10,532 → 10,412",
+      "Attributed referral revenue: EUR 11,520 → EUR 11,402",
+      "ROAS: 2.27 → 1.77"
+    ],
+    "offline": "VERIFIED OBSERVATIONS (synthetic)\n• Spend: EUR 5,076 → EUR 6,436\n• Clicks: 10,532 → 10,412\n• Attributed referral revenue: EUR 11,520 → EUR 11,402\n• ROAS: 2.27 → 1.77\n\nINVESTIGATION PRIORITY\nCost per click rose materially without a corresponding increase in clicks or conversions.\n\nPOSSIBLE EXPLANATIONS — NOT VERIFIED\nAuction, traffic mix, measurement, and site experience require independent evidence.\n\nNEXT CHECKS\n• Check Change History and Smart Bidding targets\n• Inspect Auction Insights and Search impression share\n• Segment search terms, device and conversion lag\n\nDECISION GATE\nNo automated budget changes. Validate evidence and obtain human approval.\n\nLIMITATION\nSynthetic data, no actual ad-platform access or causal estimate.",
+    "baseline": {
+      "cost_eur": 5075.56,
+      "clicks": 10532.0,
+      "conversions": 583.0,
+      "cpc": 0.4819179642992784,
+      "cvr": 0.055355108241549565,
+      "cpa": 8.705934819897085,
+      "roas": 2.269716051036733,
+      "referral_revenue_eur": 11520.08
+    },
+    "recent": {
+      "cost_eur": 6436.14,
+      "clicks": 10412.0,
+      "conversions": 577.0,
+      "cpc": 0.6181463695735689,
+      "cvr": 0.05541682673837879,
+      "cpa": 11.154488734835356,
+      "roas": 1.7714841504379955,
+      "referral_revenue_eur": 11401.52
+    },
+    "platform": [
+      {
+        "market": "Germany",
+        "period": "baseline",
+        "search_impression_share": "0.92",
+        "search_lost_is_rank": "0.05",
+        "search_lost_is_budget": "0.03",
+        "note": "Illustrative diagnostic variables; not from Google Ads"
+      },
+      {
+        "market": "Germany",
+        "period": "recent",
+        "search_impression_share": "0.83",
+        "search_lost_is_rank": "0.13",
+        "search_lost_is_budget": "0.04",
+        "note": "Illustrative diagnostic variables; not from Google Ads"
+      }
+    ]
+  },
+  {
+    "id": "Germany_generic",
+    "market": "Germany",
+    "channel": "generic",
+    "priority": "REVIEW",
+    "finding": "Low, stable attributed ROAS: persistent performance-level risk not detected by change-only alerts.",
+    "next_checks": [
+      "Confirm whether revenue value captures the intended business value",
+      "Check marginal contribution, incrementality and longer-term outcomes",
+      "Segment query intent and review bidding targets before changing spend"
+    ],
+    "observations": [
+      "Spend: EUR 3,816 → EUR 3,871",
+      "Clicks: 4,275 → 4,343",
+      "Attributed referral revenue: EUR 2,057 → EUR 2,123",
+      "ROAS: 0.54 → 0.55"
+    ],
+    "offline": "VERIFIED OBSERVATIONS (synthetic)\n• Spend: EUR 3,816 → EUR 3,871\n• Clicks: 4,275 → 4,343\n• Attributed referral revenue: EUR 2,057 → EUR 2,123\n• ROAS: 0.54 → 0.55\n\nINVESTIGATION PRIORITY\nLow, stable attributed ROAS: persistent performance-level risk not detected by change-only alerts.\n\nPOSSIBLE EXPLANATIONS — NOT VERIFIED\nAuction, traffic mix, measurement, and site experience require independent evidence.\n\nNEXT CHECKS\n• Confirm whether revenue value captures the intended business value\n• Check marginal contribution, incrementality and longer-term outcomes\n• Segment query intent and review bidding targets before changing spend\n\nDECISION GATE\nNo automated budget changes. Validate evidence and obtain human approval.\n\nLIMITATION\nSynthetic data, no actual ad-platform access or causal estimate.",
+    "baseline": {
+      "cost_eur": 3815.62,
+      "clicks": 4275.0,
+      "conversions": 123.0,
+      "cpc": 0.8925426900584795,
+      "cvr": 0.028771929824561403,
+      "cpa": 31.02130081300813,
+      "roas": 0.5389844900697659,
+      "referral_revenue_eur": 2056.56
+    },
+    "recent": {
+      "cost_eur": 3871.38,
+      "clicks": 4343.0,
+      "conversions": 127.0,
+      "cpc": 0.8914068616163943,
+      "cvr": 0.029242459129633892,
+      "cpa": 30.483307086614175,
+      "roas": 0.5484969184115225,
+      "referral_revenue_eur": 2123.44
+    },
+    "platform": []
+  },
+  {
+    "id": "France_generic",
+    "market": "France",
+    "channel": "generic",
+    "priority": "REVIEW",
+    "finding": "Low, stable attributed ROAS: persistent performance-level risk not detected by change-only alerts.",
+    "next_checks": [
+      "Confirm whether revenue value captures the intended business value",
+      "Check marginal contribution, incrementality and longer-term outcomes",
+      "Segment query intent and review bidding targets before changing spend"
+    ],
+    "observations": [
+      "Spend: EUR 3,149 → EUR 3,022",
+      "Clicks: 3,202 → 3,052",
+      "Attributed referral revenue: EUR 1,531 → EUR 1,500",
+      "ROAS: 0.49 → 0.50"
+    ],
+    "offline": "VERIFIED OBSERVATIONS (synthetic)\n• Spend: EUR 3,149 → EUR 3,022\n• Clicks: 3,202 → 3,052\n• Attributed referral revenue: EUR 1,531 → EUR 1,500\n• ROAS: 0.49 → 0.50\n\nINVESTIGATION PRIORITY\nLow, stable attributed ROAS: persistent performance-level risk not detected by change-only alerts.\n\nPOSSIBLE EXPLANATIONS — NOT VERIFIED\nAuction, traffic mix, measurement, and site experience require independent evidence.\n\nNEXT CHECKS\n• Confirm whether revenue value captures the intended business value\n• Check marginal contribution, incrementality and longer-term outcomes\n• Segment query intent and review bidding targets before changing spend\n\nDECISION GATE\nNo automated budget changes. Validate evidence and obtain human approval.\n\nLIMITATION\nSynthetic data, no actual ad-platform access or causal estimate.",
+    "baseline": {
+      "cost_eur": 3149.07,
+      "clicks": 3202.0,
+      "conversions": 98.0,
+      "cpc": 0.9834697064334791,
+      "cvr": 0.030605871330418487,
+      "cpa": 32.133367346938776,
+      "roas": 0.4860990705192326,
+      "referral_revenue_eur": 1530.76
+    },
+    "recent": {
+      "cost_eur": 3022.48,
+      "clicks": 3052.0,
+      "conversions": 96.0,
+      "cpc": 0.9903276539973788,
+      "cvr": 0.03145478374836173,
+      "cpa": 31.484166666666667,
+      "roas": 0.4961223895608904,
+      "referral_revenue_eur": 1499.52
+    },
+    "platform": []
+  },
+  {
+    "id": "UK_generic",
+    "market": "UK",
+    "channel": "generic",
+    "priority": "REVIEW",
+    "finding": "Low, stable attributed ROAS: persistent performance-level risk not detected by change-only alerts.",
+    "next_checks": [
+      "Confirm whether revenue value captures the intended business value",
+      "Check marginal contribution, incrementality and longer-term outcomes",
+      "Segment query intent and review bidding targets before changing spend"
+    ],
+    "observations": [
+      "Spend: EUR 3,354 → EUR 3,370",
+      "Clicks: 2,987 → 2,955",
+      "Attributed referral revenue: EUR 1,523 → EUR 1,505",
+      "ROAS: 0.45 → 0.45"
+    ],
+    "offline": "VERIFIED OBSERVATIONS (synthetic)\n• Spend: EUR 3,354 → EUR 3,370\n• Clicks: 2,987 → 2,955\n• Attributed referral revenue: EUR 1,523 → EUR 1,505\n• ROAS: 0.45 → 0.45\n\nINVESTIGATION PRIORITY\nLow, stable attributed ROAS: persistent performance-level risk not detected by change-only alerts.\n\nPOSSIBLE EXPLANATIONS — NOT VERIFIED\nAuction, traffic mix, measurement, and site experience require independent evidence.\n\nNEXT CHECKS\n• Confirm whether revenue value captures the intended business value\n• Check marginal contribution, incrementality and longer-term outcomes\n• Segment query intent and review bidding targets before changing spend\n\nDECISION GATE\nNo automated budget changes. Validate evidence and obtain human approval.\n\nLIMITATION\nSynthetic data, no actual ad-platform access or causal estimate.",
+    "baseline": {
+      "cost_eur": 3353.67,
+      "clicks": 2987.0,
+      "conversions": 86.0,
+      "cpc": 1.1227552728490124,
+      "cvr": 0.02879142952795447,
+      "cpa": 38.996162790697674,
+      "roas": 0.4541472476421353,
+      "referral_revenue_eur": 1523.06
+    },
+    "recent": {
+      "cost_eur": 3369.92,
+      "clicks": 2955.0,
+      "conversions": 85.0,
+      "cpc": 1.1404128595600678,
+      "cvr": 0.028764805414551606,
+      "cpa": 39.64611764705882,
+      "roas": 0.4467019988605071,
+      "referral_revenue_eur": 1505.3500000000001
+    },
+    "platform": []
+  },
+  {
+    "id": "UK_brand",
+    "market": "UK",
+    "channel": "brand",
+    "priority": "MONITOR",
+    "finding": "No material deterioration under the selected alert thresholds.",
+    "next_checks": [
+      "Monitor; validate attribution and conversion lag before any budget move"
+    ],
+    "observations": [
+      "Spend: EUR 4,089 → EUR 4,204",
+      "Clicks: 6,760 → 6,939",
+      "Attributed referral revenue: EUR 7,660 → EUR 8,184",
+      "ROAS: 1.87 → 1.95"
+    ],
+    "offline": "VERIFIED OBSERVATIONS (synthetic)\n• Spend: EUR 4,089 → EUR 4,204\n• Clicks: 6,760 → 6,939\n• Attributed referral revenue: EUR 7,660 → EUR 8,184\n• ROAS: 1.87 → 1.95\n\nINVESTIGATION PRIORITY\nNo material deterioration under the selected alert thresholds.\n\nPOSSIBLE EXPLANATIONS — NOT VERIFIED\nAuction, traffic mix, measurement, and site experience require independent evidence.\n\nNEXT CHECKS\n• Monitor; validate attribution and conversion lag before any budget move\n\nDECISION GATE\nNo automated budget changes. Validate evidence and obtain human approval.\n\nLIMITATION\nSynthetic data, no actual ad-platform access or causal estimate.",
+    "baseline": {
+      "cost_eur": 4088.88,
+      "clicks": 6760.0,
+      "conversions": 366.0,
+      "cpc": 0.6048639053254438,
+      "cvr": 0.05414201183431953,
+      "cpa": 11.171803278688525,
+      "roas": 1.8734665727534188,
+      "referral_revenue_eur": 7660.379999999999
+    },
+    "recent": {
+      "cost_eur": 4203.94,
+      "clicks": 6939.0,
+      "conversions": 391.0,
+      "cpc": 0.6058423403948695,
+      "cvr": 0.05634817697074507,
+      "cpa": 10.751764705882351,
+      "roas": 1.946657183499289,
+      "referral_revenue_eur": 8183.63
+    },
+    "platform": [
+      {
+        "market": "UK",
+        "period": "baseline",
+        "search_impression_share": "0.89",
+        "search_lost_is_rank": "0.07",
+        "search_lost_is_budget": "0.04",
+        "note": "Illustrative diagnostic variables; not from Google Ads"
+      },
+      {
+        "market": "UK",
+        "period": "recent",
+        "search_impression_share": "0.89",
+        "search_lost_is_rank": "0.07",
+        "search_lost_is_budget": "0.04",
+        "note": "Illustrative diagnostic variables; not from Google Ads"
+      }
+    ]
+  }
+]

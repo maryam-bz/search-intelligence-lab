@@ -1,0 +1,134 @@
+[
+  {
+    "market": "France",
+    "channel": "brand",
+    "period": "baseline",
+    "cost_eur": 3723.7,
+    "clicks": 7076,
+    "conversions": 424,
+    "referral_revenue_eur": 7827.04,
+    "roas": 2.102,
+    "cpa_eur": 8.78
+  },
+  {
+    "market": "France",
+    "channel": "brand",
+    "period": "recent",
+    "cost_eur": 3730.24,
+    "clicks": 7091,
+    "conversions": 277,
+    "referral_revenue_eur": 5113.42,
+    "roas": 1.371,
+    "cpa_eur": 13.47
+  },
+  {
+    "market": "France",
+    "channel": "generic",
+    "period": "baseline",
+    "cost_eur": 3149.07,
+    "clicks": 3202,
+    "conversions": 98,
+    "referral_revenue_eur": 1530.76,
+    "roas": 0.486,
+    "cpa_eur": 32.13
+  },
+  {
+    "market": "France",
+    "channel": "generic",
+    "period": "recent",
+    "cost_eur": 3022.48,
+    "clicks": 3052,
+    "conversions": 96,
+    "referral_revenue_eur": 1499.52,
+    "roas": 0.496,
+    "cpa_eur": 31.48
+  },
+  {
+    "market": "Germany",
+    "channel": "brand",
+    "period": "baseline",
+    "cost_eur": 5075.56,
+    "clicks": 10532,
+    "conversions": 583,
+    "referral_revenue_eur": 11520.08,
+    "roas": 2.27,
+    "cpa_eur": 8.71
+  },
+  {
+    "market": "Germany",
+    "channel": "brand",
+    "period": "recent",
+    "cost_eur": 6436.14,
+    "clicks": 10412,
+    "conversions": 577,
+    "referral_revenue_eur": 11401.52,
+    "roas": 1.771,
+    "cpa_eur": 11.15
+  },
+  {
+    "market": "Germany",
+    "channel": "generic",
+    "period": "baseline",
+    "cost_eur": 3815.62,
+    "clicks": 4275,
+    "conversions": 123,
+    "referral_revenue_eur": 2056.56,
+    "roas": 0.539,
+    "cpa_eur": 31.02
+  },
+  {
+    "market": "Germany",
+    "channel": "generic",
+    "period": "recent",
+    "cost_eur": 3871.38,
+    "clicks": 4343,
+    "conversions": 127,
+    "referral_revenue_eur": 2123.44,
+    "roas": 0.548,
+    "cpa_eur": 30.48
+  },
+  {
+    "market": "UK",
+    "channel": "brand",
+    "period": "baseline",
+    "cost_eur": 4088.88,
+    "clicks": 6760,
+    "conversions": 366,
+    "referral_revenue_eur": 7660.38,
+    "roas": 1.873,
+    "cpa_eur": 11.17
+  },
+  {
+    "market": "UK",
+    "channel": "brand",
+    "period": "recent",
+    "cost_eur": 4203.94,
+    "clicks": 6939,
+    "conversions": 391,
+    "referral_revenue_eur": 8183.63,
+    "roas": 1.947,
+    "cpa_eur": 10.75
+  },
+  {
+    "market": "UK",
+    "channel": "generic",
+    "period": "baseline",
+    "cost_eur": 3353.67,
+    "clicks": 2987,
+    "conversions": 86,
+    "referral_revenue_eur": 1523.06,
+    "roas": 0.454,
+    "cpa_eur": 39.0
+  },
+  {
+    "market": "UK",
+    "channel": "generic",
+    "period": "recent",
+    "cost_eur": 3369.92,
+    "clicks": 2955,
+    "conversions": 85,
+    "referral_revenue_eur": 1505.35,
+    "roas": 0.447,
+    "cpa_eur": 39.65
+  }
+]

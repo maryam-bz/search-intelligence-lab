@@ -1,0 +1,2 @@
+# Dependencies are managed in pyproject.toml and uv.lock.
+# Run uv sync --locked to set up the project environment.

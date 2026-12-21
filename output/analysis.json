@@ -1,0 +1,132 @@
+{
+  "role": "Decision-support analyst, never autonomous bidding agent",
+  "data_classification": "synthetic demonstration",
+  "signals": [
+    {
+      "market": "France",
+      "channel": "brand",
+      "changes": {
+        "cpc_pct": -0.0,
+        "cvr_pct": -34.8,
+        "roas_pct": -34.8
+      },
+      "flags": [
+        {
+          "signal": "CVR decreased >=15%",
+          "severity": "review",
+          "metric": "cvr",
+          "change_pct": -34.8,
+          "why": "Check landing pages, conversion measurement and query mix; cause is unknown."
+        },
+        {
+          "signal": "ROAS decreased >=15%",
+          "severity": "review",
+          "metric": "roas",
+          "change_pct": -34.8,
+          "why": "Review cost, conversion and referral revenue together; attributed ROAS is not incrementality."
+        }
+      ]
+    },
+    {
+      "market": "France",
+      "channel": "generic",
+      "changes": {
+        "cpc_pct": 0.7,
+        "cvr_pct": 2.8,
+        "roas_pct": 2.1
+      },
+      "flags": []
+    },
+    {
+      "market": "Germany",
+      "channel": "brand",
+      "changes": {
+        "cpc_pct": 28.3,
+        "cvr_pct": 0.1,
+        "roas_pct": -22.0
+      },
+      "flags": [
+        {
+          "signal": "CPC increased >=15%",
+          "severity": "review",
+          "metric": "cpc",
+          "change_pct": 28.3,
+          "why": "Investigate auction insights, bid strategy and traffic mix; cause is unknown."
+        },
+        {
+          "signal": "ROAS decreased >=15%",
+          "severity": "review",
+          "metric": "roas",
+          "change_pct": -22.0,
+          "why": "Review cost, conversion and referral revenue together; attributed ROAS is not incrementality."
+        }
+      ]
+    },
+    {
+      "market": "Germany",
+      "channel": "generic",
+      "changes": {
+        "cpc_pct": -0.1,
+        "cvr_pct": 1.6,
+        "roas_pct": 1.8
+      },
+      "flags": []
+    },
+    {
+      "market": "UK",
+      "channel": "brand",
+      "changes": {
+        "cpc_pct": 0.2,
+        "cvr_pct": 4.1,
+        "roas_pct": 3.9
+      },
+      "flags": []
+    },
+    {
+      "market": "UK",
+      "channel": "generic",
+      "changes": {
+        "cpc_pct": 1.6,
+        "cvr_pct": -0.1,
+        "roas_pct": -1.6
+      },
+      "flags": []
+    }
+  ],
+  "experiment": {
+    "method": "Illustrative difference-in-differences (unadjusted)",
+    "effect_eur_per_day": 71.54,
+    "ci95_eur_per_day": null,
+    "means_eur_per_day": {
+      "test_pre": 1167.88,
+      "test_post": 1291.49,
+      "control_pre": 1135.59,
+      "control_post": 1187.66
+    },
+    "assumptions": [
+      "Parallel trends unverified",
+      "No design-valid confidence interval with one geography per arm",
+      "No spillovers between geographies",
+      "Outcome is total contribution, not ad-attributed revenue"
+    ],
+    "decision": "Illustration only; no real inference about trivago or specific campaign actions."
+  },
+  "allocation_scenario": {
+    "scenario_budget_eur": 1800,
+    "risk_haircut": 0.15,
+    "allocation_eur": {
+      "Germany": 600.0,
+      "France": 800.0,
+      "UK": 400.0
+    },
+    "unallocated_eur": 0.0,
+    "modeled_net_incremental_value_eur": 404.2,
+    "warning": "Toy sensitivity model with hypothetical response curves. Not a real bid or budget recommendation."
+  },
+  "guardrails": [
+    "Do not claim causal explanations for diagnostic flags.",
+    "Do not treat attributed ROAS as incremental value.",
+    "Do not suggest executing bids or changing budgets without validated tests and human approval.",
+    "Separate observed facts, assumptions, and questions for investigation."
+  ]
+}

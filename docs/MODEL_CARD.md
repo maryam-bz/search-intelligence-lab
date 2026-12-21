@@ -1,0 +1,3 @@
+# Model card: illustrative allocation scenario
+
+The budget allocator optimizes concave response curves with hypothetical coefficients. Its output is NOT learned from this portfolio's monitoring dataset nor from the geo demo. This is intentionally a sensitivity / model-risk exercise rather than an actionable bid plan. Ad platform automated bidding already exists, so this module illustrates governance, not a production replacement. No real business impact is established. Calibrating response curves would require controlled response experiments and an objective aligned with incremental contribution.
