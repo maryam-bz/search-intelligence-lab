@@ -151,52 +151,27 @@ def build_dashboard(root: Path = ROOT):
     fig.update_yaxes(tickprefix="€")
     chart_cpa = figure(fig, height=330)
 
-    with (root / "data" / "synthetic_geo_experiment.csv").open(
-        newline="", encoding="utf-8"
-    ) as file:
-        geo_rows = list(csv.DictReader(file))
-    geo_means = {}
-    for group in ["test", "control"]:
-        for period in ["pre", "post"]:
-            vals = [
-                float(r["total_contribution_eur"])
-                for r in geo_rows
-                if r["group"] == group and r["period"] == period
-            ]
-            geo_means[(group, period)] = sum(vals) / len(vals)
+    means = exp["means_eur_per_day"]
+    changes = {}
     fig = go.Figure()
-    for group, col in [("test", BLUE), ("control", "#D47A1F")]:
-        fig.add_trace(
-            go.Scatter(
-                x=["Before", "After"],
-                y=[geo_means[(group, p)] for p in ["pre", "post"]],
-                name=group.title() + " region",
-                mode="lines+markers+text",
-                line=dict(color=col, width=3.5),
-                marker=dict(size=10),
-                text=[f"€{geo_means[(group,p)]:,.0f}" for p in ["pre", "post"]],
-                textposition="top center",
-                textfont=dict(color=col, size=12),
-                hovertemplate="%{x}: €%{y:,.2f} per day<extra>"
-                + group.title()
-                + "</extra>",
-            )
+    for group, color in [("test", BLUE), ("control", "#D47A1F")]:
+        before = means[f"{group}_pre"]
+        after = means[f"{group}_post"]
+        changes[group] = after - before
+        fig.add_bar(
+            x=["Before", "After"],
+            y=[before, after],
+            name=f"{group.title()} region",
+            marker_color=color,
+            texttemplate="€%{y:,.0f}",
+            textposition="outside",
+            textfont=dict(color=NAVY, size=12),
+            cliponaxis=False,
+            hovertemplate="%{x}: €%{y:,.2f} per day<extra>%{fullData.name}</extra>",
         )
-    fig.update_layout(
-        margin=dict(l=65, r=38, t=42, b=84),
-        yaxis_title="Avg daily total contribution (€)",
-        xaxis_title=None,
-    )
-    fig.update_yaxes(tickprefix="€", tickformat=",.0f")
+    fig.update_layout(barmode="group", bargap=0.2, bargroupgap=0.08)
+    fig.update_yaxes(tickprefix="€", tickformat=",.0f", rangemode="tozero")
     chart_geo = figure(fig, height=375)
-    exp_parts = {
-        g: geo_means[(g, "post")] - geo_means[(g, "pre")] for g in ["test", "control"]
-    }
-    geo_summary = (
-        f"Test region: €{geo_means[('test','pre')]:,.0f} → €{geo_means[('test','post')]:,.0f} per day "
-        f"(change {exp_parts['test']:+.1f}). Control region: €{geo_means[('control','pre')]:,.0f} → €{geo_means[('control','post')]:,.0f} "
-        f"(change {exp_parts['control']:+.1f}). Difference between changes: {exp['effect_eur_per_day']:+.1f} €/day."
-    )
 
     with (root / "data" / "synthetic_platform_diagnostics.csv").open(
         newline="", encoding="utf-8"
@@ -263,8 +238,8 @@ def build_dashboard(root: Path = ROOT):
         chart_roas=chart_roas,
         chart_cpa=chart_cpa,
         chart_geo=chart_geo,
-        experiment_effect=f"{exp['effect_eur_per_day']:+.1f} €",
-        geo_summary=geo_summary,
+        experiment_effect=exp["effect_eur_per_day"],
+        changes=changes,
     )
     (root / "portfolio_demo.html").write_text(content, encoding="utf-8")
     (root / "output" / "campaign_briefs.json").write_text(

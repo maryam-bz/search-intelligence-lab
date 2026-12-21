@@ -1,5 +1,6 @@
 """Contract tests for the rendered offline dashboard."""
 
+import json
 import shutil
 from pathlib import Path
 
@@ -28,9 +29,19 @@ def test_correct_js_metric_keys(source):
     assert "['CPC',x=>" not in source
 
 
-def test_experiment_labels(source):
-    assert "Average € per day, before vs after" in source
-    assert "difference between their changes" in source
+def test_experiment_comparison(source):
+    section = source.split('<section id="experiment"', 1)[1].split("</section>", 1)[0]
+    assert "Did the advertising intervention create additional value?" in section
+    assert '"barmode":"group"' in section
+    args = section.split("Plotly.newPlot(", 1)[1]
+    traces, _ = json.JSONDecoder().raw_decode(args.split(",", 1)[1].lstrip())
+    assert [trace["name"] for trace in traces] == ["Test region", "Control region"]
+    for trace in traces:
+        assert trace["type"] == "bar"
+        assert trace["x"] == ["Before", "After"]
+    assert "+€123.6" in section
+    assert "+€52.1" in section
+    assert "+€71.5 / day" in section
 
 
 def test_budget_slider_explained(source):
